@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Monday Edition — 7 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1024px; height: 1024px; background: #e8e2d2; }
+  .page {
+    width: 1024px; height: 1024px; background: #f8f4e9; color: #141414;
+    padding: 22px 30px 14px 30px; overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+    border-top: 10px solid #a01e22;
+  }
+  .topline { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px; letter-spacing: 2px; color: #5a5346; text-transform: uppercase; }
+  .masthead { text-align: center; font-size: 64px; line-height: 1; font-weight: 700;
+    letter-spacing: 1px; margin: 6px 0 2px 0; color: #111; }
+  .masthead .red { color: #a01e22; }
+  .subhead { text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 13px;
+    letter-spacing: 4px; color: #5a5346; text-transform: uppercase; margin-bottom: 8px; }
+  .rule { border: none; border-top: 3px solid #141414; margin: 4px 0; }
+  .rule.thin { border-top-width: 1px; }
+  .dateline { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px; font-weight: 700; letter-spacing: 1px; padding: 5px 0; }
+  .dateline span:nth-child(2) { color: #a01e22; }
+
+  /* LEAD */
+  .lead { display: flex; gap: 18px; border: 2px solid #141414; padding: 12px 16px 10px 16px;
+    margin-top: 6px; background: #fffdf4; }
+  .lead-text { flex: 1 1 560px; }
+  .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700;
+    letter-spacing: 3px; color: #fff; background: #a01e22; display: inline-block;
+    padding: 3px 8px; margin-bottom: 7px; }
+  .lead h1 { font-size: 36px; line-height: 1.04; font-weight: 700; letter-spacing: -0.5px; }
+  .lead p { font-family: Arial, Helvetica, sans-serif; font-size: 15.5px; line-height: 1.4;
+    margin-top: 7px; color: #222; }
+  .lead p b { color: #a01e22; }
+  .source { font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #6b6355;
+    margin-top: 7px; letter-spacing: 0.4px; }
+  .chart { flex: 0 0 300px; border-left: 1px solid #c9c2ae; padding-left: 14px; }
+  .chart .cap { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: 700;
+    letter-spacing: 1px; color: #5a5346; text-transform: uppercase; margin-bottom: 4px; }
+
+  /* GRID */
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+  .card { border: 1.5px solid #141414; background: #fffdf4; padding: 8px 12px 6px 12px;
+    display: flex; gap: 10px; height: 150px; overflow: hidden; }
+  .card .txt { flex: 1; }
+  .card .tag { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: 700;
+    letter-spacing: 2px; color: #a01e22; text-transform: uppercase; }
+  .card h2 { font-size: 19.5px; line-height: 1.12; margin: 3px 0 5px 0; }
+  .card p { font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.38; color: #262626; }
+  .card .source { font-size: 11px; margin-top: 5px; }
+  .card .art { flex: 0 0 108px; align-self: center; }
+
+  /* WEEK AHEAD */
+  .week { margin-top: 10px; border-top: 3px solid #141414; border-bottom: 3px solid #141414;
+    padding: 7px 2px 8px 2px; }
+  .week h3 { font-family: Arial, Helvetica, sans-serif; font-size: 13px; letter-spacing: 3px;
+    color: #a01e22; margin-bottom: 4px; }
+  .week .items { display: flex; gap: 18px; font-family: Arial, Helvetica, sans-serif; }
+  .week .item { flex: 1; font-size: 13px; line-height: 1.32; color: #222; }
+  .week .item b { font-size: 13px; }
+  .foot { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif;
+    font-size: 11.5px; color: #6b6355; margin-top: 4px; letter-spacing: 0.5px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topline"><span>Vol. I &mdash; No. 1</span><span>One page &middot; One day &middot; The world</span><span>Price: Free</span></div>
+  <div class="masthead">THE <span class="red">MONDAY</span> EDITION</div>
+  <div class="subhead">The world&rsquo;s news, summed up in a single page</div>
+  <hr class="rule">
+  <div class="dateline"><span>MONDAY 7 DECEMBER 2026</span><span>LEAD &middot; MARKETS &middot; WORLD</span><span>ALL STORIES DATED TODAY</span></div>
+  <hr class="rule thin">
+
+  <div class="lead">
+    <div class="lead-text">
+      <span class="kicker">LEAD STORY &mdash; MARKETS</span>
+      <h1>Bitcoin bounces back above $46,000 after its $40,800 crash low</h1>
+      <p>Bitcoin surged back to <b>$46,568</b> by Monday morning, up from a Saturday low near <b>$40,833</b>, as a short squeeze lifted it to an intraday high of $47,314. Traders now watch Thursday&rsquo;s Federal Reserve rate decision &mdash; and whether the rebound holds after five weeks of ETF outflows.</p>
+      <div class="source">Sources: Finnhub / Binance price data, CoinLab &mdash; Monday 7 December 2026</div>
+    </div>
+    <div class="chart">
+      <div class="cap">Bitcoin / USD &mdash; the weekend whipsaw</div>
+      <svg width="286" height="150" viewBox="0 0 286 150" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="286" height="150" fill="#f3efe0"/>
+        <line x1="30" y1="12" x2="30" y2="128" stroke="#999" stroke-width="1"/>
+        <line x1="30" y1="128" x2="278" y2="128" stroke="#999" stroke-width="1"/>
+        <text x="34" y="22" font-family="Arial" font-size="10" fill="#666">$60k</text>
+        <text x="34" y="72" font-family="Arial" font-size="10" fill="#666">$50k</text>
+        <text x="34" y="122" font-family="Arial" font-size="10" fill="#666">$40k</text>
+        <polyline points="54,64 88,106 128,122 172,94 216,46 272,58" fill="none" stroke="#a01e22" stroke-width="3"/>
+        <circle cx="128" cy="122" r="4" fill="#a01e22"/>
+        <circle cx="272" cy="58" r="4" fill="#a01e22"/>
+        <text x="118" y="142" font-family="Arial" font-size="10" fill="#a01e22" font-weight="bold">$40,833 Sat low</text>
+        <text x="196" y="34" font-family="Arial" font-size="10" fill="#a01e22" font-weight="bold">$47,314 high</text>
+      </svg>
+      <div class="source">Sat low $40,833 &middot; Mon $46,568</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="txt">
+        <div class="tag">India &middot; Economy</div>
+        <h2>India&rsquo;s central bank hikes rates in its biggest move in four years</h2>
+        <p>The Reserve Bank of India raised its repo rate by 50 basis points to 6% to curb inflation running above target &mdash; its largest increase since 2022.</p>
+        <div class="source">Source: Reserve Bank of India / Reuters &mdash; Mon 7 Dec 2026</div>
+      </div>
+      <div class="art">
+        <svg width="108" height="120" viewBox="0 0 108 120" xmlns="http://www.w3.org/2000/svg">
+          <rect x="8" y="100" width="92" height="8" fill="#141414"/>
+          <rect x="14" y="92" width="80" height="8" fill="#141414"/>
+          <rect x="20" y="58" width="8" height="34" fill="#a01e22"/><rect x="38" y="58" width="8" height="34" fill="#141414"/>
+          <rect x="56" y="58" width="8" height="34" fill="#a01e22"/><rect x="74" y="58" width="8" height="34" fill="#141414"/>
+          <polygon points="54,14 6,52 102,52" fill="#141414"/>
+          <circle cx="54" cy="36" r="9" fill="#f8f4e9"/><text x="54" y="41" font-family="Georgia" font-size="13" font-weight="bold" text-anchor="middle" fill="#a01e22">&#8377;</text>
+          <polyline points="14,86 38,70 62,78 92,58" fill="none" stroke="#a01e22" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="txt">
+        <div class="tag">United States &middot; Immigration</div>
+        <h2>U.S. launches nationwide audit of H-1B visas and green cards</h2>
+        <p>The Labor Department&rsquo;s Inspector General opened a sweeping audit of the H-1B and PERM programmes to probe fraud and protect U.S. workers&rsquo; shot at the jobs.</p>
+        <div class="source">Source: U.S. Dept. of Labor OIG &mdash; Mon 7 Dec 2026</div>
+      </div>
+      <div class="art">
+        <svg width="108" height="120" viewBox="0 0 108 120" xmlns="http://www.w3.org/2000/svg">
+          <rect x="22" y="14" width="64" height="84" fill="#fffdf4" stroke="#141414" stroke-width="2"/>
+          <line x1="32" y1="30" x2="76" y2="30" stroke="#141414" stroke-width="2"/>
+          <line x1="32" y1="42" x2="76" y2="42" stroke="#141414" stroke-width="2"/>
+          <line x1="32" y1="54" x2="66" y2="54" stroke="#141414" stroke-width="2"/>
+          <rect x="30" y="66" width="48" height="14" fill="#a01e22"/>
+          <text x="54" y="77" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle" fill="#fff">AUDIT</text>
+          <circle cx="82" cy="92" r="16" fill="none" stroke="#141414" stroke-width="3"/>
+          <line x1="70" y1="80" x2="94" y2="104" stroke="#141414" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="txt">
+        <div class="tag">Britain &middot; Security</div>
+        <h2>MI6 chief warns AI poses &lsquo;potentially catastrophic&rsquo; risks</h2>
+        <p>Blaise Metreweli told the Doha Forum that AI is speeding up conflict and could break encryption &mdash; but war with Russia is not &ldquo;inexorable&rdquo;.</p>
+        <div class="source">Source: BBC / Reuters, Doha Forum &mdash; Mon 7 Dec 2026</div>
+      </div>
+      <div class="art">
+        <svg width="108" height="120" viewBox="0 0 108 120" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="54" cy="56" r="38" fill="none" stroke="#141414" stroke-width="2"/>
+          <circle cx="54" cy="56" r="24" fill="none" stroke="#a01e22" stroke-width="2"/>
+          <circle cx="54" cy="56" r="9" fill="#a01e22"/>
+          <line x1="54" y1="8" x2="54" y2="18" stroke="#141414" stroke-width="2"/>
+          <line x1="54" y1="94" x2="54" y2="104" stroke="#141414" stroke-width="2"/>
+          <line x1="6" y1="56" x2="16" y2="56" stroke="#141414" stroke-width="2"/>
+          <line x1="92" y1="56" x2="102" y2="56" stroke="#141414" stroke-width="2"/>
+          <rect x="18" y="104" width="72" height="6" fill="#141414"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="txt">
+        <div class="tag">Middle East &middot; Gaza</div>
+        <h2>Israel says it hit a top Hamas militant in Gaza strike</h2>
+        <p>Israel said its latest strike in Gaza targeted a senior Hamas militant, as diplomacy over the territory&rsquo;s future and an international stabilisation force continues.</p>
+        <div class="source">Source: Reuters / AP &mdash; Mon 7 Dec 2026</div>
+      </div>
+      <div class="art">
+        <svg width="108" height="120" viewBox="0 0 108 120" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="14" width="88" height="88" fill="#e9e4d2" stroke="#141414" stroke-width="2"/>
+          <path d="M14 88 L40 52 L58 72 L74 44 L98 78 L98 98 L14 98 Z" fill="#c9c2ae"/>
+          <path d="M14 98 L40 62 L58 82 L74 54 L98 88" fill="none" stroke="#141414" stroke-width="1.5"/>
+          <circle cx="70" cy="36" r="8" fill="#a01e22"/>
+          <circle cx="70" cy="36" r="13" fill="none" stroke="#a01e22" stroke-width="2"/>
+          <text x="54" y="112" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle" fill="#141414">GAZA</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="txt">
+        <div class="tag">Australia &middot; Bondi</div>
+        <h2>Bondi on edge nearly a year after the beach shooting</h2>
+        <p>Police arrested a man at Bondi Beach ahead of an event marking the shooting&rsquo;s anniversary, as Australia remembers the victims almost one year on.</p>
+        <div class="source">Source: AP &mdash; Mon 7 Dec 2026</div>
+      </div>
+      <div class="art">
+        <svg width="108" height="120" viewBox="0 0 108 120" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="26" r="14" fill="#e8b64c"/>
+          <path d="M6 78 Q26 58 46 78 T86 78 T104 74 L104 104 L6 104 Z" fill="#7fa8c9"/>
+          <path d="M6 88 Q26 74 46 88 T86 88" fill="none" stroke="#fff" stroke-width="2"/>
+          <path d="M6 98 Q26 86 46 98 T86 98" fill="none" stroke="#fff" stroke-width="2"/>
+          <rect x="10" y="60" width="30" height="4" fill="#a01e22"/>
+          <rect x="14" y="50" width="4" height="12" fill="#141414"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="txt">
+        <div class="tag">Asia &middot; Crime</div>
+        <h2>Sri Lanka arrests 120 in Chinese-backed scam crackdown</h2>
+        <p>Police swept scam centres in a major raid, detaining 120 people in the latest strike against the online fraud rings operating across the region.</p>
+        <div class="source">Source: Reuters / AP &mdash; Mon 7 Dec 2026</div>
+      </div>
+      <div class="art">
+        <svg width="108" height="120" viewBox="0 0 108 120" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="34" r="14" fill="#fffdf4" stroke="#141414" stroke-width="2"/>
+          <circle cx="78" cy="34" r="14" fill="#fffdf4" stroke="#141414" stroke-width="2"/>
+          <circle cx="54" cy="76" r="14" fill="#fffdf4" stroke="#141414" stroke-width="2"/>
+          <line x1="42" y1="42" x2="46" y2="64" stroke="#a01e22" stroke-width="2"/>
+          <line x1="66" y1="42" x2="62" y2="64" stroke="#a01e22" stroke-width="2"/>
+          <line x1="44" y1="34" x2="64" y2="34" stroke="#a01e22" stroke-width="2"/>
+          <circle cx="30" cy="34" r="4" fill="#a01e22"/><circle cx="78" cy="34" r="4" fill="#a01e22"/><circle cx="54" cy="76" r="4" fill="#a01e22"/>
+          <text x="54" y="112" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle" fill="#141414">120 HELD</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="week">
+    <h3>THE WEEK AHEAD &mdash; WHAT TO WATCH</h3>
+    <div class="items">
+      <div class="item"><b>FED DECIDES THURSDAY.</b> U.S. rates decision due 10 Dec; a hike is likely. <i>(Reuters, Mon 7 Dec 2026.)</i></div>
+      <div class="item"><b>TOKYO WATCH.</b> Japan&rsquo;s bank reportedly eyeing a rise to 1.5% on 17&ndash;18 Dec. <i>(Reuters, Mon 7 Dec 2026.)</i></div>
+      <div class="item"><b>G20 IN MIAMI.</b> Trump invites Nigeria&rsquo;s Tinubu and Kenya&rsquo;s Ruto to the 14&ndash;15 Dec summit. <i>(ThisDay, Mon 7 Dec 2026.)</i></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>THE MONDAY EDITION &mdash; Monday 7 December 2026</span><span>Every story sourced and dated today; background labelled where older.</span></div>
+</div>
+</body>
+</html>
